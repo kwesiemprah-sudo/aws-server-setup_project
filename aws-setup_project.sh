@@ -95,4 +95,3 @@ echo ""
 
 echo "Server setup and hardening complete."
 echo "All SSH best practices have been applied and verified."
-EOF
