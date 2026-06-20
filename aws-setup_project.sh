@@ -1,4 +1,4 @@
-cat > aws-setup.sh << 'EOF'
+
 #!/usr/bin/env bash
 
 # Project: Provision and Harden a Linux Server on AWS EC2
